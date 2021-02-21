@@ -17,7 +17,6 @@ Provide cross-platform APIs for:
 # 1.0 Roadmap
 
 1. Utilities for handling essential environment variables
-1. Proper cleanup
 1. macOS support
 1. Finalize API
 1. 1.0
