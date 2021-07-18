@@ -26,7 +26,3 @@ Provide cross-platform APIs for:
 - Preferred NUMA node & Affinity
 - ProcessPriorityClas
 - Other fine tunes...
-
-# Open questions
-
-- Should the `StdOutputHandle` family just be a `SafeHandle` instead of a `SafeFileHandle`?
